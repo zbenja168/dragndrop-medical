@@ -23,16 +23,6 @@ window.AT_SITE = {
    "current": false
   },
   {
-   "label": "Picture QBank",
-   "url": "https://zbenja168.github.io/cardio-picqbank/",
-   "current": false
-  },
-  {
-   "label": "Cardiopulmonary Picture QBank",
-   "url": "https://zbenja168.github.io/cardiopulm-picqbank/",
-   "current": false
-  },
-  {
    "label": "3D Anatomy",
    "url": "https://zbenja168.github.io/anatomy-3d/?s=cv",
    "current": false
@@ -56,11 +46,6 @@ window.AT_SITE = {
      "label": "Games",
      "url": "https://zbenja168.github.io/dragndrop-medical/resp_index.html",
      "current": true
-    },
-    {
-     "label": "Picture QBank",
-     "url": "https://zbenja168.github.io/cardiopulm-picqbank/",
-     "current": false
     },
     {
      "label": "3D Anatomy",
