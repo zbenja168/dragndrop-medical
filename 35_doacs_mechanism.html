@@ -3,30 +3,30 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DOACs &mdash; Factor Xa Inhibitors: Mechanism &amp; Pharmacology</title>
+    <title>DOACs — Factor Xa Inhibitors: Mechanism &amp; Pharmacology · Cardiovascular Games · Active Transport</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: linear-gradient(135deg, #0d001a 0%, #1e0035 50%, #2d0050 100%); color: #e4e4e4; padding: 20px; min-height: 100vh; }
         .container { max-width: 1600px; margin: 0 auto; }
-        h1 { text-align: center; color: #c084fc; margin-bottom: 10px; font-size: 2.2em; text-shadow: 0 0 20px rgba(192,132,252,0.5); }
+        h1 { text-align: center; color: #ec4899; margin-bottom: 10px; font-size: 2.2em; text-shadow: 0 0 20px rgba(192,132,252,0.5); }
         .subtitle { text-align: center; color: #a0a0a0; margin-bottom: 25px; font-size: 1.1em; }
         .stats-controls { display: flex; justify-content: space-between; align-items: center; margin-bottom: 25px; flex-wrap: wrap; gap: 15px; }
         .stats { display: flex; gap: 25px; flex-wrap: wrap; }
         .stat-item { background: rgba(192,132,252,0.1); padding: 12px 20px; border-radius: 8px; border: 1px solid rgba(192,132,252,0.3); }
-        .stat-label { color: #c084fc; font-weight: bold; margin-right: 8px; }
+        .stat-label { color: #ec4899; font-weight: bold; margin-right: 8px; }
         .controls { display: flex; gap: 12px; flex-wrap: wrap; }
         .btn { padding: 12px 24px; border: none; border-radius: 8px; cursor: pointer; font-size: 0.95em; font-weight: 600; transition: all 0.3s ease; box-shadow: 0 4px 15px rgba(0,0,0,0.3); }
         .btn-primary { background: linear-gradient(135deg, #7e22ce 0%, #581c87 100%); color: white; }
         .btn-primary:hover { transform: translateY(-2px); }
         .btn-secondary { background: linear-gradient(135deg, #9333ea 0%, #7e22ce 100%); color: white; }
         .btn-secondary:hover { transform: translateY(-2px); }
-        .btn-success { background: linear-gradient(135deg, #c084fc 0%, #a855f7 100%); color: #0d001a; }
+        .btn-success { background: linear-gradient(135deg, #ec4899 0%, #a855f7 100%); color: #0d001a; }
         .btn-success:hover { transform: translateY(-2px); }
         .btn-danger { background: linear-gradient(135deg, #ef4444 0%, #b91c1c 100%); color: white; }
         .btn-danger:hover { transform: translateY(-2px); }
         .main-content { display: grid; grid-template-columns: 350px 1fr; gap: 25px; align-items: start; }
         .word-bank-container { position: sticky; top: 20px; background: rgba(13,0,26,0.95); border-radius: 12px; padding: 20px; border: 2px solid rgba(192,132,252,0.3); box-shadow: 0 8px 32px rgba(0,0,0,0.5); }
-        .word-bank-title { color: #c084fc; font-size: 1.3em; margin-bottom: 15px; text-align: center; font-weight: bold; }
+        .word-bank-title { color: #ec4899; font-size: 1.3em; margin-bottom: 15px; text-align: center; font-weight: bold; }
         .tabs { display: flex; gap: 5px; margin-bottom: 15px; border-bottom: 2px solid rgba(192,132,252,0.3); }
         .tab { flex: 1; padding: 10px; background: rgba(255,255,255,0.05); border: none; color: #a0a0a0; cursor: pointer; transition: all 0.3s ease; font-size: 0.85em; font-weight: 600; border-radius: 8px 8px 0 0; }
         .tab.active { background: linear-gradient(135deg, #7e22ce 0%, #581c87 100%); color: white; }
@@ -36,16 +36,16 @@
         .word-bank::-webkit-scrollbar { width: 8px; }
         .word-bank::-webkit-scrollbar-thumb { background: rgba(192,132,252,0.5); border-radius: 4px; }
         .draggable-item { background: linear-gradient(135deg, #2d0050 0%, #1e0035 100%); padding: 12px 15px; margin-bottom: 10px; border-radius: 8px; cursor: move; border: 2px solid rgba(192,132,252,0.4); transition: all 0.3s ease; font-size: 0.95em; line-height: 1.4; }
-        .draggable-item:hover { background: linear-gradient(135deg, #400070 0%, #2d0050 100%); border-color: #c084fc; transform: translateX(5px); box-shadow: 0 4px 15px rgba(192,132,252,0.3); }
+        .draggable-item:hover { background: linear-gradient(135deg, #400070 0%, #2d0050 100%); border-color: #ec4899; transform: translateX(5px); box-shadow: 0 4px 15px rgba(192,132,252,0.3); }
         .draggable-item.dragging { opacity: 0.5; transform: rotate(2deg); }
         .cards-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(480px, 1fr)); gap: 20px; }
         .drug-card { background: rgba(25,0,45,0.95); border-radius: 12px; padding: 20px; border: 2px solid rgba(192,132,252,0.3); box-shadow: 0 8px 32px rgba(0,0,0,0.5); }
         .drug-card-title { background: linear-gradient(135deg, #7e22ce 0%, #581c87 100%); color: white; padding: 12px; border-radius: 8px; font-size: 1.2em; font-weight: bold; margin-bottom: 15px; text-align: center; }
         .drop-zones { display: grid; gap: 12px; }
         .drop-row { display: grid; grid-template-columns: 140px 1fr; gap: 10px; align-items: start; }
-        .drop-label { background: rgba(192,132,252,0.1); padding: 10px; border-radius: 6px; font-weight: 600; color: #c084fc; font-size: 0.9em; display: flex; align-items: center; border: 1px solid rgba(192,132,252,0.3); }
+        .drop-label { background: rgba(192,132,252,0.1); padding: 10px; border-radius: 6px; font-weight: 600; color: #ec4899; font-size: 0.9em; display: flex; align-items: center; border: 1px solid rgba(192,132,252,0.3); }
         .drop-zone { min-height: 60px; background: rgba(0,0,0,0.3); border: 2px dashed rgba(192,132,252,0.3); border-radius: 8px; padding: 10px; transition: all 0.3s ease; display: flex; flex-direction: column; gap: 8px; }
-        .drop-zone.drag-over { background: rgba(192,132,252,0.2); border-color: #c084fc; border-style: solid; box-shadow: 0 0 20px rgba(192,132,252,0.3); }
+        .drop-zone.drag-over { background: rgba(192,132,252,0.2); border-color: #ec4899; border-style: solid; box-shadow: 0 0 20px rgba(192,132,252,0.3); }
         .dropped-item { background: linear-gradient(135deg, #2d0050 0%, #1e0035 100%); padding: 10px 12px; border-radius: 6px; cursor: move; border: 2px solid rgba(192,132,252,0.4); transition: all 0.3s ease; font-size: 0.9em; line-height: 1.4; }
         .dropped-item.correct { background: linear-gradient(135deg, #0f9b0f 0%, #0a7c0a 100%); border-color: #00ff00; animation: correctPulse 0.5s ease; }
         .dropped-item.incorrect { background: linear-gradient(135deg, #c41e3a 0%, #9a1829 100%); border-color: #ff4444; animation: incorrectShake 0.5s ease; }
@@ -57,26 +57,31 @@
         .summary-content::-webkit-scrollbar { width: 10px; }
         .summary-content::-webkit-scrollbar-thumb { background: rgba(192,132,252,0.5); border-radius: 5px; }
         .summary-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 25px; padding-bottom: 15px; border-bottom: 2px solid rgba(192,132,252,0.3); }
-        .summary-title { color: #c084fc; font-size: 1.8em; font-weight: bold; }
+        .summary-title { color: #ec4899; font-size: 1.8em; font-weight: bold; }
         .close-btn { background: rgba(255,68,68,0.2); border: 2px solid #ff4444; color: #ff4444; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 600; transition: all 0.3s ease; }
         .close-btn:hover { background: #ff4444; color: white; }
-        .summary-drug { margin-bottom: 25px; background: rgba(0,0,0,0.3); padding: 20px; border-radius: 8px; border-left: 4px solid #c084fc; }
-        .summary-drug-title { color: #c084fc; font-size: 1.3em; margin-bottom: 15px; font-weight: bold; }
+        .summary-drug { margin-bottom: 25px; background: rgba(0,0,0,0.3); padding: 20px; border-radius: 8px; border-left: 4px solid #ec4899; }
+        .summary-drug-title { color: #ec4899; font-size: 1.3em; margin-bottom: 15px; font-weight: bold; }
         .summary-category { margin-bottom: 12px; }
         .summary-category-title { color: #d8b4fe; font-weight: 600; margin-bottom: 5px; font-size: 1.05em; }
         .summary-category-content { color: #e4e4e4; padding-left: 15px; line-height: 1.6; }
         @media (max-width: 1200px) { .main-content { grid-template-columns: 1fr; } .word-bank-container { position: relative; } .cards-container { grid-template-columns: 1fr; } }
         @media (max-width: 768px) { h1 { font-size: 1.6em; } .stats-controls { flex-direction: column; } .drop-row { grid-template-columns: 1fr; } }
     </style>
+<!-- at-tools -->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="at-tools.css?v=76b7553f">
+<!-- /at-tools -->
 </head>
 <body>
+<!-- at-header --><script src="at-site.js?v=76b7553f"></script><script src="at-header.js?v=76b7553f" data-page="game"></script><!-- /at-header -->
 <a href="index.html" style="position:fixed;top:12px;left:12px;z-index:9999;background:rgba(0,0,0,0.55);color:#94a3b8;border:1px solid rgba(255,255,255,0.13);border-radius:20px;padding:5px 13px;font-size:.72rem;text-decoration:none;font-family:'Segoe UI',sans-serif;backdrop-filter:blur(8px);transition:.15s;letter-spacing:.3px;" onmouseover="this.style.color='#f1f5f9';this.style.borderColor='rgba(255,255,255,0.3)'" onmouseout="this.style.color='#94a3b8';this.style.borderColor='rgba(255,255,255,0.13)'">&#8592; Index</a>
 <a href="34_cardiovascular_imaging_advanced.html" style="position:fixed;top:12px;z-index:9999;background:rgba(0,0,0,0.72);color:#e2e8f0;border:1px solid rgba(255,255,255,0.22);border-radius:22px;padding:8px 18px;font-size:.85rem;font-weight:600;text-decoration:none;font-family:'Segoe UI',sans-serif;backdrop-filter:blur(10px);transition:.15s;display:inline-flex;align-items:center;gap:6px;right:115px;" onmouseover="this.style.color='#fff';this.style.borderColor='rgba(255,255,255,0.5)';this.style.background='rgba(0,0,0,0.88)'" onmouseout="this.style.color='#e2e8f0';this.style.borderColor='rgba(255,255,255,0.22)';this.style.background='rgba(0,0,0,0.72)'">&#8592; Previous</a>
 <a href="36_doacs_clinical.html" style="position:fixed;top:12px;z-index:9999;background:rgba(0,0,0,0.72);color:#e2e8f0;border:1px solid rgba(255,255,255,0.22);border-radius:22px;padding:8px 18px;font-size:.85rem;font-weight:600;text-decoration:none;font-family:'Segoe UI',sans-serif;backdrop-filter:blur(10px);transition:.15s;display:inline-flex;align-items:center;gap:6px;right:12px;" onmouseover="this.style.color='#fff';this.style.borderColor='rgba(255,255,255,0.5)';this.style.background='rgba(0,0,0,0.88)'" onmouseout="this.style.color='#e2e8f0';this.style.borderColor='rgba(255,255,255,0.22)';this.style.background='rgba(0,0,0,0.72)'">Next &#8594;</a>
 
 
     <div class="container">
-        <h1>&#128137; DOACs &mdash; Factor Xa Inhibitors: Mechanism &amp; Pharmacology</h1>
+        <h1>DOACs &mdash; Factor Xa Inhibitors: Mechanism &amp; Pharmacology</h1>
         <p class="subtitle">Match each drug or agent with its target, mechanism of action, key pharmacokinetics, and reversal or monitoring strategy</p>
         <div class="stats-controls">
             <div class="stats">
@@ -92,7 +97,7 @@
         </div>
         <div class="main-content">
             <div class="word-bank-container">
-                <div class="word-bank-title">&#128218; Word Bank</div>
+                <div class="word-bank-title">Word Bank</div>
                 <div class="tabs">
                     <button class="tab active" onclick="switchTab('target', this)">Target</button>
                     <button class="tab" onclick="switchTab('mechanism', this)">Mechanism</button>
@@ -110,7 +115,7 @@
     <div class="summary-modal" id="summaryModal">
         <div class="summary-content">
             <div class="summary-header">
-                <div class="summary-title">&#128214; Complete Summary</div>
+                <div class="summary-title">Complete Summary</div>
                 <button class="close-btn" onclick="closeSummary()">Close</button>
             </div>
             <div id="summaryContent"></div>
@@ -260,20 +265,5 @@
         function closeSummary() { document.getElementById('summaryModal').classList.remove('active'); }
         initGame();
     </script>
-<!-- Active Transport badge (auto-injected; matches the React BrandBadge) -->
-<a id="at-badge-root" href="https://activetransport.app" target="_blank" rel="noopener noreferrer" title="Made by Active Transport — AI NBME questions from your notes" style="position:fixed;left:16px;bottom:16px;z-index:2147483000;display:flex;align-items:center;gap:8px;padding:7px 12px 7px 9px;border-radius:999px;background:rgba(15,23,42,.92);border:1px solid #334155;text-decoration:none;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);box-shadow:0 4px 14px rgba(0,0,0,.35);font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;transition:transform .15s ease,box-shadow .15s ease;">
-  <span style="position:relative;display:inline-block;width:22px;height:22px;flex-shrink:0;">
-    <span style="position:absolute;left:0;top:calc(50% - 3.9px);transform:translateY(-50%);width:100%;height:1.6px;background:#475569;border-radius:1px;"></span>
-    <span style="position:absolute;left:0;top:50%;transform:translateY(-50%);width:100%;height:1.6px;background:#475569;border-radius:1px;"></span>
-    <span style="position:absolute;left:0;top:calc(50% + 3.9px);transform:translateY(-50%);width:100%;height:1.6px;background:#475569;border-radius:1px;"></span>
-    <span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:6.3px;height:11px;background:#0f172a;border-left:1.6px solid #22d3ee;border-right:1.6px solid #22d3ee;border-radius:2px;z-index:1;"></span>
-    <span style="position:absolute;left:50%;transform:translateX(-50%);width:3.9px;height:3.9px;border-radius:50%;background:#22c55e;box-shadow:0 0 4px #22c55e;z-index:2;animation:atBadgeParticle 2s ease-in-out infinite;"></span>
-  </span>
-  <span style="display:flex;flex-direction:column;line-height:1.05;">
-    <span style="font-size:.82rem;font-weight:800;letter-spacing:-.02em;background:linear-gradient(135deg,#38bdf8,#22d3ee 45%,#2dd4bf);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;">Active Transport</span>
-    <span style="font-size:.62rem;color:#64748b;">AI NBME questions &rarr;</span>
-  </span>
-</a>
-<style>@keyframes atBadgeParticle{0%{top:-2px;opacity:0}15%{opacity:1}50%{top:50%;opacity:1}85%{opacity:1}100%{top:100%;opacity:0}}#at-badge-root:hover{transform:translateY(-1px);box-shadow:0 6px 20px rgba(34,211,238,.18)}</style>
 </body>
 </html>

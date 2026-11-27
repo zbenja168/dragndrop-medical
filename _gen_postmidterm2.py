@@ -378,3 +378,11 @@ for g in games:
     print(f"OK: {g['filename']}")
 
 print(f"\nGenerated {len(games)} game files (109-114).")
+
+# Primary Active Transport shared header/styles (C:/study-tools/_shared/STYLE_SPEC.md):
+# re-apply the shared header, titles and emoji rules to the pages just written.
+import subprocess as _sp, sys as _sys  # noqa: E402
+_here = os.path.dirname(os.path.abspath(__file__))
+_sync = os.path.join(_here, "..", "..", "_shared", "sync_static.py")
+if os.path.exists(_sync):
+    _sp.run([_sys.executable, _sync, "dragndrop-medical=" + _here], check=True)

@@ -53,3 +53,11 @@ for filename, prev_file, next_file in files:
     print(f"OK: {filename} (prev={'yes' if prev_file else 'no'}, next={'yes' if next_file else 'no'})")
 
 print("\nNav buttons added to all files.")
+
+# Primary Active Transport shared header/styles (C:/study-tools/_shared/STYLE_SPEC.md):
+# re-apply the shared header, titles and emoji rules to the pages just written.
+import subprocess as _sp, sys as _sys  # noqa: E402
+_here = os.path.dirname(os.path.abspath(__file__))
+_sync = os.path.join(_here, "..", "..", "_shared", "sync_static.py")
+if os.path.exists(_sync):
+    _sp.run([_sys.executable, _sync, "dragndrop-medical=" + _here], check=True)

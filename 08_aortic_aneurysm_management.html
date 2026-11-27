@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aortic Aneurysm Management - Drag & Drop Study Game</title>
+    <title>Aortic Aneurysm &amp;#8212; Management · Cardiovascular Games · Active Transport</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
@@ -16,7 +16,7 @@
         .container { max-width: 1600px; margin: 0 auto; }
         h1 {
             text-align: center;
-            color: #c084fc;
+            color: #ec4899;
             margin-bottom: 10px;
             font-size: 2.2em;
             text-shadow: 0 0 20px rgba(192, 132, 252, 0.5);
@@ -32,7 +32,7 @@
             padding: 12px 20px; border-radius: 8px;
             border: 1px solid rgba(192, 132, 252, 0.3);
         }
-        .stat-label { color: #c084fc; font-weight: bold; margin-right: 8px; }
+        .stat-label { color: #ec4899; font-weight: bold; margin-right: 8px; }
         .controls { display: flex; gap: 12px; flex-wrap: wrap; }
         .btn {
             padding: 12px 24px; border: none; border-radius: 8px; cursor: pointer;
@@ -55,7 +55,7 @@
             border: 2px solid rgba(192, 132, 252, 0.3);
             box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
         }
-        .word-bank-title { color: #c084fc; font-size: 1.3em; margin-bottom: 15px; text-align: center; font-weight: bold; }
+        .word-bank-title { color: #ec4899; font-size: 1.3em; margin-bottom: 15px; text-align: center; font-weight: bold; }
         .tabs { display: flex; gap: 5px; margin-bottom: 15px; border-bottom: 2px solid rgba(192, 132, 252, 0.3); }
         .tab {
             flex: 1; padding: 10px; background: rgba(255,255,255,0.05); border: none;
@@ -80,7 +80,7 @@
         }
         .draggable-item:hover {
             background: linear-gradient(135deg, #3b1560 0%, #250a3d 100%);
-            border-color: #c084fc; transform: translateX(5px);
+            border-color: #ec4899; transform: translateX(5px);
             box-shadow: 0 4px 15px rgba(192, 132, 252, 0.3);
         }
         .draggable-item.dragging { opacity: 0.5; transform: rotate(2deg); }
@@ -99,7 +99,7 @@
         .drop-row { display: grid; grid-template-columns: 140px 1fr; gap: 10px; align-items: start; }
         .drop-label {
             background: rgba(192, 132, 252, 0.1); padding: 10px; border-radius: 6px;
-            font-weight: 600; color: #c084fc; font-size: 0.9em;
+            font-weight: 600; color: #ec4899; font-size: 0.9em;
             display: flex; align-items: center; border: 1px solid rgba(192, 132, 252, 0.3);
         }
         .drop-zone {
@@ -109,7 +109,7 @@
             display: flex; flex-direction: column; gap: 8px;
         }
         .drop-zone.drag-over {
-            background: rgba(192, 132, 252, 0.2); border-color: #c084fc; border-style: solid;
+            background: rgba(192, 132, 252, 0.2); border-color: #ec4899; border-style: solid;
             box-shadow: 0 0 20px rgba(192, 132, 252, 0.3);
         }
         .dropped-item {
@@ -118,7 +118,7 @@
             border: 2px solid rgba(192, 132, 252, 0.4); transition: all 0.3s ease;
             font-size: 0.9em; line-height: 1.4;
         }
-        .dropped-item:hover { background: linear-gradient(135deg, #3b1560 0%, #250a3d 100%); border-color: #c084fc; }
+        .dropped-item:hover { background: linear-gradient(135deg, #3b1560 0%, #250a3d 100%); border-color: #ec4899; }
         .dropped-item.correct { background: linear-gradient(135deg, #0f9b0f 0%, #0a7c0a 100%); border-color: #00ff00; animation: correctPulse 0.5s ease; }
         .dropped-item.incorrect { background: linear-gradient(135deg, #c41e3a 0%, #9a1829 100%); border-color: #ff4444; animation: incorrectShake 0.5s ease; }
         @keyframes correctPulse { 0%,100%{transform:scale(1)} 50%{transform:scale(1.05);box-shadow:0 0 20px rgba(0,255,0,0.5)} }
@@ -143,14 +143,14 @@
             margin-bottom: 25px; padding-bottom: 15px;
             border-bottom: 2px solid rgba(192, 132, 252, 0.3);
         }
-        .summary-title { color: #c084fc; font-size: 1.8em; font-weight: bold; }
+        .summary-title { color: #ec4899; font-size: 1.8em; font-weight: bold; }
         .close-btn {
             background: rgba(255,68,68,0.2); border: 2px solid #ff4444; color: #ff4444;
             padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 600; transition: all 0.3s ease;
         }
         .close-btn:hover { background: #ff4444; color: white; }
-        .summary-drug { margin-bottom: 25px; background: rgba(0,0,0,0.3); padding: 20px; border-radius: 8px; border-left: 4px solid #c084fc; }
-        .summary-drug-title { color: #c084fc; font-size: 1.3em; margin-bottom: 15px; font-weight: bold; }
+        .summary-drug { margin-bottom: 25px; background: rgba(0,0,0,0.3); padding: 20px; border-radius: 8px; border-left: 4px solid #ec4899; }
+        .summary-drug-title { color: #ec4899; font-size: 1.3em; margin-bottom: 15px; font-weight: bold; }
         .summary-category { margin-bottom: 12px; }
         .summary-category-title { color: #38bdf8; font-weight: 600; margin-bottom: 5px; font-size: 1.05em; }
         .summary-category-content { color: #e4e4e4; padding-left: 15px; line-height: 1.6; }
@@ -168,15 +168,20 @@
             .drop-label { text-align: center; }
         }
     </style>
+<!-- at-tools -->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="at-tools.css?v=76b7553f">
+<!-- /at-tools -->
 </head>
 <body>
+<!-- at-header --><script src="at-site.js?v=76b7553f"></script><script src="at-header.js?v=76b7553f" data-page="game"></script><!-- /at-header -->
 <a href="index.html" style="position:fixed;top:12px;left:12px;z-index:9999;background:rgba(0,0,0,0.55);color:#94a3b8;border:1px solid rgba(255,255,255,0.13);border-radius:20px;padding:5px 13px;font-size:.72rem;text-decoration:none;font-family:'Segoe UI',sans-serif;backdrop-filter:blur(8px);transition:.15s;letter-spacing:.3px;" onmouseover="this.style.color='#f1f5f9';this.style.borderColor='rgba(255,255,255,0.3)'" onmouseout="this.style.color='#94a3b8';this.style.borderColor='rgba(255,255,255,0.13)'">&#8592; Index</a>
 <a href="07_aortic_aneurysm_types.html" style="position:fixed;top:12px;z-index:9999;background:rgba(0,0,0,0.72);color:#e2e8f0;border:1px solid rgba(255,255,255,0.22);border-radius:22px;padding:8px 18px;font-size:.85rem;font-weight:600;text-decoration:none;font-family:'Segoe UI',sans-serif;backdrop-filter:blur(10px);transition:.15s;display:inline-flex;align-items:center;gap:6px;right:115px;" onmouseover="this.style.color='#fff';this.style.borderColor='rgba(255,255,255,0.5)';this.style.background='rgba(0,0,0,0.88)'" onmouseout="this.style.color='#e2e8f0';this.style.borderColor='rgba(255,255,255,0.22)';this.style.background='rgba(0,0,0,0.72)'">&#8592; Previous</a>
 <a href="09_aortic_dissection_types.html" style="position:fixed;top:12px;z-index:9999;background:rgba(0,0,0,0.72);color:#e2e8f0;border:1px solid rgba(255,255,255,0.22);border-radius:22px;padding:8px 18px;font-size:.85rem;font-weight:600;text-decoration:none;font-family:'Segoe UI',sans-serif;backdrop-filter:blur(10px);transition:.15s;display:inline-flex;align-items:center;gap:6px;right:12px;" onmouseover="this.style.color='#fff';this.style.borderColor='rgba(255,255,255,0.5)';this.style.background='rgba(0,0,0,0.88)'" onmouseout="this.style.color='#e2e8f0';this.style.borderColor='rgba(255,255,255,0.22)';this.style.background='rgba(0,0,0,0.72)'">Next &#8594;</a>
 
 
     <div class="container">
-        <h1>&#129761; Aortic Aneurysm &#8212; Management</h1>
+        <h1>Aortic Aneurysm &#8212; Management</h1>
         <p class="subtitle">Drag and drop facts to match each management scenario</p>
         <div class="stats-controls">
             <div class="stats">
@@ -192,7 +197,7 @@
         </div>
         <div class="main-content">
             <div class="word-bank-container">
-                <div class="word-bank-title">&#128218; Word Bank</div>
+                <div class="word-bank-title">Word Bank</div>
                 <div class="tabs">
                     <button class="tab active" onclick="switchTab('indication', this)">Indication</button>
                     <button class="tab" onclick="switchTab('approach', this)">Approach</button>
@@ -210,7 +215,7 @@
     <div class="summary-modal" id="summaryModal">
         <div class="summary-content">
             <div class="summary-header">
-                <div class="summary-title">&#128214; Complete Summary</div>
+                <div class="summary-title">Complete Summary</div>
                 <button class="close-btn" onclick="closeSummary()">Close</button>
             </div>
             <div id="summaryContent"></div>
@@ -417,8 +422,8 @@
             const bank = document.getElementById(cat + '-bank');
             const correct = Array.from(bank.querySelectorAll('.draggable-item')).find(i => i.dataset.entity === entity);
             if (correct) {
-                correct.style.boxShadow = '0 0 15px 3px #c084fc';
-                correct.style.borderColor = '#c084fc';
+                correct.style.boxShadow = '0 0 15px 3px #ec4899';
+                correct.style.borderColor = '#ec4899';
                 setTimeout(() => { correct.style.boxShadow = ''; correct.style.borderColor = ''; }, 2000);
                 const catBtn = document.querySelector(`.tab[onclick*="${cat}"]`);
                 if (catBtn && !catBtn.classList.contains('active')) catBtn.click();
@@ -468,20 +473,5 @@
 
         initGame();
     </script>
-<!-- Active Transport badge (auto-injected; matches the React BrandBadge) -->
-<a id="at-badge-root" href="https://activetransport.app" target="_blank" rel="noopener noreferrer" title="Made by Active Transport — AI NBME questions from your notes" style="position:fixed;left:16px;bottom:16px;z-index:2147483000;display:flex;align-items:center;gap:8px;padding:7px 12px 7px 9px;border-radius:999px;background:rgba(15,23,42,.92);border:1px solid #334155;text-decoration:none;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);box-shadow:0 4px 14px rgba(0,0,0,.35);font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;transition:transform .15s ease,box-shadow .15s ease;">
-  <span style="position:relative;display:inline-block;width:22px;height:22px;flex-shrink:0;">
-    <span style="position:absolute;left:0;top:calc(50% - 3.9px);transform:translateY(-50%);width:100%;height:1.6px;background:#475569;border-radius:1px;"></span>
-    <span style="position:absolute;left:0;top:50%;transform:translateY(-50%);width:100%;height:1.6px;background:#475569;border-radius:1px;"></span>
-    <span style="position:absolute;left:0;top:calc(50% + 3.9px);transform:translateY(-50%);width:100%;height:1.6px;background:#475569;border-radius:1px;"></span>
-    <span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:6.3px;height:11px;background:#0f172a;border-left:1.6px solid #22d3ee;border-right:1.6px solid #22d3ee;border-radius:2px;z-index:1;"></span>
-    <span style="position:absolute;left:50%;transform:translateX(-50%);width:3.9px;height:3.9px;border-radius:50%;background:#22c55e;box-shadow:0 0 4px #22c55e;z-index:2;animation:atBadgeParticle 2s ease-in-out infinite;"></span>
-  </span>
-  <span style="display:flex;flex-direction:column;line-height:1.05;">
-    <span style="font-size:.82rem;font-weight:800;letter-spacing:-.02em;background:linear-gradient(135deg,#38bdf8,#22d3ee 45%,#2dd4bf);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;">Active Transport</span>
-    <span style="font-size:.62rem;color:#64748b;">AI NBME questions &rarr;</span>
-  </span>
-</a>
-<style>@keyframes atBadgeParticle{0%{top:-2px;opacity:0}15%{opacity:1}50%{top:50%;opacity:1}85%{opacity:1}100%{top:100%;opacity:0}}#at-badge-root:hover{transform:translateY(-1px);box-shadow:0 6px 20px rgba(34,211,238,.18)}</style>
 </body>
 </html>

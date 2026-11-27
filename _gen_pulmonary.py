@@ -3302,3 +3302,11 @@ with open(os.path.join(outdir, "resp_index.html"), "w", encoding="utf-8") as f:
     f.write(index_html)
 print("Created: resp_index.html")
 print(f"\nDone! {total_games} games across {total_sections} sections.")
+
+# Primary Active Transport shared header/styles (C:/study-tools/_shared/STYLE_SPEC.md):
+# re-apply the shared header, titles and emoji rules to the pages just written.
+import subprocess as _sp, sys as _sys  # noqa: E402
+_here = os.path.dirname(os.path.abspath(__file__))
+_sync = os.path.join(_here, "..", "..", "_shared", "sync_static.py")
+if os.path.exists(_sync):
+    _sp.run([_sys.executable, _sync, "dragndrop-medical=" + _here], check=True)

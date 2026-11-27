@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>IPM Study – Drag &amp; Drop Games</title>
+<title>IPM Games · Active Transport</title>
 <style>
   :root{--bg:#080810;--surface:#101018;--surface2:#181824;--text:#f1f5f9;--muted:#94a3b8;--border:rgba(255,255,255,0.07);}
   *{box-sizing:border-box;margin:0;padding:0;}
@@ -43,18 +43,21 @@
   .num{flex-shrink:0;background:var(--c,#8b5cf6);color:#fff;border-radius:5px;padding:2px 5px;font-size:.6rem;font-weight:800;margin-top:1px;opacity:.9;letter-spacing:.3px;}
   .ctitle{font-size:.75rem;line-height:1.45;color:var(--text);}
 </style>
+<!-- at-tools -->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="at-tools.css?v=76b7553f">
+<!-- /at-tools -->
 </head>
 <body>
+<!-- at-header --><script src="at-site.js?v=76b7553f"></script><script src="at-header.js?v=76b7553f" data-page="index"></script><!-- /at-header -->
 
-<header>
-  <h1>IPM Study</h1>
-  <p>Drag &amp; Drop Study Games &nbsp;&middot;&nbsp; Integrated Patient Management</p>
+<header class="at-hero">
   <div class="pills">
     <span class="pill"><b>12</b> games</span>
     <span class="pill"><b>12</b> source topics</span>
     <span class="pill"><b>3</b> sections</span>
-    <a href="index.html" style="text-decoration:none;"><span class="pill" style="border-color:rgba(225,29,72,0.4);cursor:pointer;transition:.15s;" onmouseover="this.style.background='rgba(225,29,72,0.15)';this.style.borderColor='#e11d48'" onmouseout="this.style.background='rgba(255,255,255,.05)';this.style.borderColor='rgba(225,29,72,0.4)'">&#x2764; <b style="color:#e11d48">CardioStudy</b></span></a>
-    <a href="resp_index.html" style="text-decoration:none;"><span class="pill" style="border-color:rgba(20,184,166,0.4);cursor:pointer;transition:.15s;" onmouseover="this.style.background='rgba(20,184,166,0.15)';this.style.borderColor='#14b8a6'" onmouseout="this.style.background='rgba(255,255,255,.05)';this.style.borderColor='rgba(20,184,166,0.4)'">&#x1FAC1; <b style="color:#14b8a6">RespiStudy</b></span></a>
+    <a href="index.html" style="text-decoration:none;"><span class="pill" style="border-color:rgba(225,29,72,0.4);cursor:pointer;transition:.15s;" onmouseover="this.style.background='rgba(225,29,72,0.15)';this.style.borderColor='#e11d48'" onmouseout="this.style.background='rgba(255,255,255,.05)';this.style.borderColor='rgba(225,29,72,0.4)'"><b style="color:#e11d48">CardioStudy</b></span></a>
+    <a href="resp_index.html" style="text-decoration:none;"><span class="pill" style="border-color:rgba(20,184,166,0.4);cursor:pointer;transition:.15s;" onmouseover="this.style.background='rgba(20,184,166,0.15)';this.style.borderColor='#14b8a6'" onmouseout="this.style.background='rgba(255,255,255,.05)';this.style.borderColor='rgba(20,184,166,0.4)'"><b style="color:#14b8a6">RespiStudy</b></span></a>
   </div>
   <div class="search-wrap">
     <input type="text" id="search" placeholder="Search by topic or number..." autocomplete="off">
@@ -68,7 +71,7 @@
 <!-- 1. PROFESSIONALISM & ETHICS -->
 <section class="section" data-section>
   <div class="section-head">
-    <span class="section-icon">&#x2696;</span>
+    <span class="section-icon"></span>
     <span class="section-title">Professionalism &amp; Ethics</span>
     <span class="section-badge">4 games</span>
   </div>
@@ -83,7 +86,7 @@
 <!-- 2. HEALTHCARE SYSTEMS & QUALITY -->
 <section class="section" data-section>
   <div class="section-head">
-    <span class="section-icon">&#x1F3E5;</span>
+    <span class="section-icon"></span>
     <span class="section-title">Healthcare Systems &amp; Quality</span>
     <span class="section-badge">4 games</span>
   </div>
@@ -98,7 +101,7 @@
 <!-- 3. WELLNESS & NUTRITION -->
 <section class="section" data-section>
   <div class="section-head">
-    <span class="section-icon">&#x1F9D8;</span>
+    <span class="section-icon"></span>
     <span class="section-title">Wellness &amp; Nutrition</span>
     <span class="section-badge">4 games</span>
   </div>
@@ -129,20 +132,5 @@ document.getElementById('search').addEventListener('input', function() {
   document.getElementById('noResults').style.display = anyVisible ? 'none' : 'block';
 });
 </script>
-<!-- Active Transport badge (auto-injected; matches the React BrandBadge) -->
-<a id="at-badge-root" href="https://activetransport.app" target="_blank" rel="noopener noreferrer" title="Made by Active Transport — AI NBME questions from your notes" style="position:fixed;left:16px;bottom:16px;z-index:2147483000;display:flex;align-items:center;gap:8px;padding:7px 12px 7px 9px;border-radius:999px;background:rgba(15,23,42,.92);border:1px solid #334155;text-decoration:none;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);box-shadow:0 4px 14px rgba(0,0,0,.35);font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;transition:transform .15s ease,box-shadow .15s ease;">
-  <span style="position:relative;display:inline-block;width:22px;height:22px;flex-shrink:0;">
-    <span style="position:absolute;left:0;top:calc(50% - 3.9px);transform:translateY(-50%);width:100%;height:1.6px;background:#475569;border-radius:1px;"></span>
-    <span style="position:absolute;left:0;top:50%;transform:translateY(-50%);width:100%;height:1.6px;background:#475569;border-radius:1px;"></span>
-    <span style="position:absolute;left:0;top:calc(50% + 3.9px);transform:translateY(-50%);width:100%;height:1.6px;background:#475569;border-radius:1px;"></span>
-    <span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:6.3px;height:11px;background:#0f172a;border-left:1.6px solid #22d3ee;border-right:1.6px solid #22d3ee;border-radius:2px;z-index:1;"></span>
-    <span style="position:absolute;left:50%;transform:translateX(-50%);width:3.9px;height:3.9px;border-radius:50%;background:#22c55e;box-shadow:0 0 4px #22c55e;z-index:2;animation:atBadgeParticle 2s ease-in-out infinite;"></span>
-  </span>
-  <span style="display:flex;flex-direction:column;line-height:1.05;">
-    <span style="font-size:.82rem;font-weight:800;letter-spacing:-.02em;background:linear-gradient(135deg,#38bdf8,#22d3ee 45%,#2dd4bf);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;">Active Transport</span>
-    <span style="font-size:.62rem;color:#64748b;">AI NBME questions &rarr;</span>
-  </span>
-</a>
-<style>@keyframes atBadgeParticle{0%{top:-2px;opacity:0}15%{opacity:1}50%{top:50%;opacity:1}85%{opacity:1}100%{top:100%;opacity:0}}#at-badge-root:hover{transform:translateY(-1px);box-shadow:0 6px 20px rgba(34,211,238,.18)}</style>
 </body>
 </html>

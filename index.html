@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CardioStudy – Drag &amp; Drop Games</title>
+<title>Cardiovascular Games · Active Transport</title>
 <style>
   :root{--bg:#080810;--surface:#101018;--surface2:#181824;--text:#f1f5f9;--muted:#94a3b8;--border:rgba(255,255,255,0.07);}
   *{box-sizing:border-box;margin:0;padding:0;}
@@ -43,37 +43,20 @@
   .num{flex-shrink:0;background:var(--c,#e11d48);color:#fff;border-radius:5px;padding:2px 5px;font-size:.6rem;font-weight:800;margin-top:1px;opacity:.9;letter-spacing:.3px;}
   .ctitle{font-size:.75rem;line-height:1.45;color:var(--text);}
 </style>
+<!-- at-tools -->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="at-tools.css?v=76b7553f">
+<!-- /at-tools -->
 </head>
-<body><!-- Active Transport home card (auto-injected into index pages; matches React BrandCard) -->
-<a id="at-card-root" href="https://activetransport.app" target="_blank" rel="noopener noreferrer" style="display:flex;align-items:center;gap:16px;max-width:820px;margin:18px auto;padding:16px 18px;border-radius:16px;text-decoration:none;background:linear-gradient(135deg,rgba(34,211,238,.08),rgba(45,212,191,.05));border:1px solid #1e3a44;font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;">
-  <span style="position:relative;display:inline-block;width:34px;height:34px;flex-shrink:0;">
-    <span style="position:absolute;left:0;top:calc(50% - 6px);transform:translateY(-50%);width:100%;height:2.4px;background:#475569;border-radius:1px;"></span>
-    <span style="position:absolute;left:0;top:50%;transform:translateY(-50%);width:100%;height:2.4px;background:#475569;border-radius:1px;"></span>
-    <span style="position:absolute;left:0;top:calc(50% + 6px);transform:translateY(-50%);width:100%;height:2.4px;background:#475569;border-radius:1px;"></span>
-    <span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:9.7px;height:17px;background:#0f172a;border-left:2.4px solid #22d3ee;border-right:2.4px solid #22d3ee;border-radius:2px;z-index:1;"></span>
-    <span style="position:absolute;left:50%;transform:translateX(-50%);width:6px;height:6px;border-radius:50%;background:#22c55e;box-shadow:0 0 4px #22c55e;z-index:2;animation:atBadgeParticle 2s ease-in-out infinite;"></span>
-  </span>
-  <span style="flex:1 1 auto;min-width:0;">
-    <span style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;">
-      <span style="font-size:1.05rem;font-weight:800;letter-spacing:-.02em;background:linear-gradient(135deg,#38bdf8,#22d3ee 45%,#2dd4bf);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;">Active Transport</span>
-      <span style="font-size:.7rem;color:#5eead4;border:1px solid #164e46;border-radius:999px;padding:1px 8px;">the full app</span>
-    </span>
-    <span style="display:block;margin:4px 0 0;font-size:.86rem;color:#94a3b8;line-height:1.45;">This free study game is a Secondary Active Transport tool. Active Transport turns your notes, lectures, and Anki decks into NBME-style practice questions in seconds &mdash; on top of a 12,000-question bank.</span>
-  </span>
-  <span style="flex-shrink:0;align-self:center;white-space:nowrap;padding:9px 16px;border-radius:10px;font-size:.85rem;font-weight:600;color:#0f172a;background:linear-gradient(135deg,#38bdf8,#2dd4bf);">Try Active Transport &rarr;</span>
-</a>
-
-
-<header>
-  <h1>CardioStudy</h1>
-  <p>Drag &amp; Drop Study Games &nbsp;·&nbsp; Cardiovascular Medicine</p>
+<body>
+<!-- at-header --><script src="at-site.js?v=76b7553f"></script><script src="at-header.js?v=76b7553f" data-page="index"></script><!-- /at-header -->
+<header class="at-hero">
   <div class="pills">
     <span class="pill"><b>155</b> games</span>
     <span class="pill"><b>75</b> source topics</span>
     <span class="pill"><b>19</b> sections</span>
-    <a href="quizzes.html" style="text-decoration:none;"><span class="pill" style="border-color:rgba(251,146,60,0.4);cursor:pointer;transition:.15s;" onmouseover="this.style.background='rgba(251,146,60,0.15)';this.style.borderColor='#fb923c'" onmouseout="this.style.background='rgba(255,255,255,.05)';this.style.borderColor='rgba(251,146,60,0.4)'">&#x1F4DD; <b style="color:#fb923c">Quizzes</b></span></a>
-    <a href="resp_index.html" style="text-decoration:none;"><span class="pill" style="border-color:rgba(20,184,166,0.4);cursor:pointer;transition:.15s;" onmouseover="this.style.background='rgba(20,184,166,0.15)';this.style.borderColor='#14b8a6'" onmouseout="this.style.background='rgba(255,255,255,.05)';this.style.borderColor='rgba(20,184,166,0.4)'">&#x1FAC1; <b style="color:#14b8a6">RespiStudy</b></span></a>
-    <a href="ipm_index.html" style="text-decoration:none;"><span class="pill" style="border-color:rgba(139,92,246,0.4);cursor:pointer;transition:.15s;" onmouseover="this.style.background='rgba(139,92,246,0.15)';this.style.borderColor='#8b5cf6'" onmouseout="this.style.background='rgba(255,255,255,.05)';this.style.borderColor='rgba(139,92,246,0.4)'">&#x2695; <b style="color:#8b5cf6">IPM Study</b></span></a>
+    <a href="quizzes.html" style="text-decoration:none;"><span class="pill" style="border-color:rgba(251,146,60,0.4);cursor:pointer;transition:.15s;" onmouseover="this.style.background='rgba(251,146,60,0.15)';this.style.borderColor='#fb923c'" onmouseout="this.style.background='rgba(255,255,255,.05)';this.style.borderColor='rgba(251,146,60,0.4)'"><b style="color:#fb923c">Quizzes</b></span></a>
+    <a href="ipm_index.html" style="text-decoration:none;"><span class="pill" style="border-color:rgba(139,92,246,0.4);cursor:pointer;transition:.15s;" onmouseover="this.style.background='rgba(139,92,246,0.15)';this.style.borderColor='#8b5cf6'" onmouseout="this.style.background='rgba(255,255,255,.05)';this.style.borderColor='rgba(139,92,246,0.4)'"><b style="color:#8b5cf6">IPM Study</b></span></a>
   </div>
   <div class="search-wrap">
     <input type="text" id="search" placeholder="Search by topic or number…" autocomplete="off">
@@ -87,7 +70,7 @@
 <!-- 1. CARDIOVASCULAR ANATOMY -->
 <section class="section" data-section>
   <div class="section-head">
-    <span class="section-icon">&#x2764;</span>
+    <span class="section-icon"></span>
     <span class="section-title">Cardiovascular Anatomy</span>
     <span class="section-badge">8 games</span>
   </div>
@@ -106,7 +89,7 @@
 <!-- 2. HISTOLOGY -->
 <section class="section" data-section>
   <div class="section-head">
-    <span class="section-icon">&#x1F52C;</span>
+    <span class="section-icon"></span>
     <span class="section-title">Histology</span>
     <span class="section-badge">4 games</span>
   </div>
@@ -121,7 +104,7 @@
 <!-- 3. CARDIAC PHYSIOLOGY -->
 <section class="section" data-section>
   <div class="section-head">
-    <span class="section-icon">&#x1F4C8;</span>
+    <span class="section-icon"></span>
     <span class="section-title">Cardiac Physiology</span>
     <span class="section-badge">16 games</span>
   </div>
@@ -148,7 +131,7 @@
 <!-- 4. ECG -->
 <section class="section" data-section>
   <div class="section-head">
-    <span class="section-icon">&#x26A1;</span>
+    <span class="section-icon"></span>
     <span class="section-title">Electrocardiography (ECG)</span>
     <span class="section-badge">8 games</span>
   </div>
@@ -167,7 +150,7 @@
 <!-- 5. BLOOD PRESSURE REGULATION -->
 <section class="section" data-section>
   <div class="section-head">
-    <span class="section-icon">&#x1FA78;</span>
+    <span class="section-icon"></span>
     <span class="section-title">Blood Pressure Regulation</span>
     <span class="section-badge">10 games</span>
   </div>
@@ -188,7 +171,7 @@
 <!-- 6. HYPERTENSION -->
 <section class="section" data-section>
   <div class="section-head">
-    <span class="section-icon">&#x1F4A5;</span>
+    <span class="section-icon"></span>
     <span class="section-title">Hypertension</span>
     <span class="section-badge">12 games</span>
   </div>
@@ -211,7 +194,7 @@
 <!-- 7. DYSLIPIDEMIA & ASCVD -->
 <section class="section" data-section>
   <div class="section-head">
-    <span class="section-icon">&#x1F9EA;</span>
+    <span class="section-icon"></span>
     <span class="section-title">Dyslipidemia &amp; ASCVD</span>
     <span class="section-badge">10 games</span>
   </div>
@@ -232,7 +215,7 @@
 <!-- 8. CORONARY ARTERY DISEASE & ACS -->
 <section class="section" data-section>
   <div class="section-head">
-    <span class="section-icon">&#x1F6A8;</span>
+    <span class="section-icon"></span>
     <span class="section-title">Coronary Artery Disease &amp; ACS</span>
     <span class="section-badge">8 games</span>
   </div>
@@ -251,7 +234,7 @@
 <!-- 9. PERIPHERAL VASCULAR DISEASE -->
 <section class="section" data-section>
   <div class="section-head">
-    <span class="section-icon">&#x1F9B5;</span>
+    <span class="section-icon"></span>
     <span class="section-title">Peripheral Vascular Disease</span>
     <span class="section-badge">12 games</span>
   </div>
@@ -274,7 +257,7 @@
 <!-- 10. VENOUS & LYMPHATIC DISEASE -->
 <section class="section" data-section>
   <div class="section-head">
-    <span class="section-icon">&#x1F49C;</span>
+    <span class="section-icon"></span>
     <span class="section-title">Venous &amp; Lymphatic Disease</span>
     <span class="section-badge">6 games</span>
   </div>
@@ -291,7 +274,7 @@
 <!-- 11. VASCULITIS -->
 <section class="section" data-section>
   <div class="section-head">
-    <span class="section-icon">&#x1F9AC;</span>
+    <span class="section-icon"></span>
     <span class="section-title">Vasculitis</span>
     <span class="section-badge">7 games</span>
   </div>
@@ -309,7 +292,7 @@
 <!-- 13. ARRHYTHMIAS & ELECTROPHYSIOLOGY -->
 <section class="section" data-section>
   <div class="section-head">
-    <span class="section-icon">&#x26A1;</span>
+    <span class="section-icon"></span>
     <span class="section-title">Arrhythmias &amp; Electrophysiology</span>
     <span class="section-badge">16 games</span>
   </div>
@@ -336,7 +319,7 @@
 <!-- 14. HEART FAILURE -->
 <section class="section" data-section>
   <div class="section-head">
-    <span class="section-icon">&#x1F49C;</span>
+    <span class="section-icon"></span>
     <span class="section-title">Heart Failure</span>
     <span class="section-badge">8 games</span>
   </div>
@@ -355,7 +338,7 @@
 <!-- 15. CARDIOMYOPATHIES & STRUCTURAL HEART -->
 <section class="section" data-section>
   <div class="section-head">
-    <span class="section-icon">&#x1F4A2;</span>
+    <span class="section-icon"></span>
     <span class="section-title">Cardiomyopathies &amp; Structural Heart</span>
     <span class="section-badge">10 games</span>
   </div>
@@ -376,7 +359,7 @@
 <!-- 16. VALVULAR HEART DISEASE -->
 <section class="section" data-section>
   <div class="section-head">
-    <span class="section-icon">&#x1FA7A;</span>
+    <span class="section-icon"></span>
     <span class="section-title">Valvular Heart Disease</span>
     <span class="section-badge">3 games</span>
   </div>
@@ -390,7 +373,7 @@
 <!-- 17. PERICARDIAL DISEASE -->
 <section class="section" data-section>
   <div class="section-head">
-    <span class="section-icon">&#x1F9E9;</span>
+    <span class="section-icon"></span>
     <span class="section-title">Pericardial Disease</span>
     <span class="section-badge">4 games</span>
   </div>
@@ -405,7 +388,7 @@
 <!-- 18. ENDOCARDITIS -->
 <section class="section" data-section>
   <div class="section-head">
-    <span class="section-icon">&#x1F9AB;</span>
+    <span class="section-icon"></span>
     <span class="section-title">Endocarditis</span>
     <span class="section-badge">3 games</span>
   </div>
@@ -419,7 +402,7 @@
 <!-- 19. SHOCK -->
 <section class="section" data-section>
   <div class="section-head">
-    <span class="section-icon">&#x26A1;</span>
+    <span class="section-icon"></span>
     <span class="section-title">Shock</span>
     <span class="section-badge">2 games</span>
   </div>
@@ -432,7 +415,7 @@
 <!-- 20. CONGENITAL HEART DISEASE -->
 <section class="section" data-section>
   <div class="section-head">
-    <span class="section-icon">&#x1F476;</span>
+    <span class="section-icon"></span>
     <span class="section-title">Congenital Heart Disease</span>
     <span class="section-badge">7 games</span>
   </div>
@@ -450,7 +433,7 @@
 <!-- 21. CARDIOVASCULAR IMAGING (was 12) -->
 <section class="section" data-section>
   <div class="section-head">
-    <span class="section-icon">&#x1F4F7;</span>
+    <span class="section-icon"></span>
     <span class="section-title">Cardiovascular Imaging</span>
     <span class="section-badge">2 games</span>
   </div>
@@ -484,20 +467,5 @@ search.addEventListener('input', () => {
   noResults.style.display = (!anyVisible && q) ? 'block' : 'none';
 });
 </script>
-<!-- Active Transport badge (auto-injected; matches the React BrandBadge) -->
-<a id="at-badge-root" href="https://activetransport.app" target="_blank" rel="noopener noreferrer" title="Made by Active Transport — AI NBME questions from your notes" style="position:fixed;left:16px;bottom:16px;z-index:2147483000;display:flex;align-items:center;gap:8px;padding:7px 12px 7px 9px;border-radius:999px;background:rgba(15,23,42,.92);border:1px solid #334155;text-decoration:none;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);box-shadow:0 4px 14px rgba(0,0,0,.35);font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;transition:transform .15s ease,box-shadow .15s ease;">
-  <span style="position:relative;display:inline-block;width:22px;height:22px;flex-shrink:0;">
-    <span style="position:absolute;left:0;top:calc(50% - 3.9px);transform:translateY(-50%);width:100%;height:1.6px;background:#475569;border-radius:1px;"></span>
-    <span style="position:absolute;left:0;top:50%;transform:translateY(-50%);width:100%;height:1.6px;background:#475569;border-radius:1px;"></span>
-    <span style="position:absolute;left:0;top:calc(50% + 3.9px);transform:translateY(-50%);width:100%;height:1.6px;background:#475569;border-radius:1px;"></span>
-    <span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:6.3px;height:11px;background:#0f172a;border-left:1.6px solid #22d3ee;border-right:1.6px solid #22d3ee;border-radius:2px;z-index:1;"></span>
-    <span style="position:absolute;left:50%;transform:translateX(-50%);width:3.9px;height:3.9px;border-radius:50%;background:#22c55e;box-shadow:0 0 4px #22c55e;z-index:2;animation:atBadgeParticle 2s ease-in-out infinite;"></span>
-  </span>
-  <span style="display:flex;flex-direction:column;line-height:1.05;">
-    <span style="font-size:.82rem;font-weight:800;letter-spacing:-.02em;background:linear-gradient(135deg,#38bdf8,#22d3ee 45%,#2dd4bf);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;">Active Transport</span>
-    <span style="font-size:.62rem;color:#64748b;">AI NBME questions &rarr;</span>
-  </span>
-</a>
-<style>@keyframes atBadgeParticle{0%{top:-2px;opacity:0}15%{opacity:1}50%{top:50%;opacity:1}85%{opacity:1}100%{top:100%;opacity:0}}#at-badge-root:hover{transform:translateY(-1px);box-shadow:0 6px 20px rgba(34,211,238,.18)}</style>
 </body>
 </html>
