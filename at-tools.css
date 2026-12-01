@@ -256,6 +256,11 @@ html:has(main [data-section] a.card) .section-head { display: flex; flex-directi
 html:has(main [data-section] a.card) .section-title { font-family: 'Bricolage Grotesque', 'Inter', system-ui, sans-serif; font-size: 1.02rem; font-weight: 600; line-height: 1.3; color: var(--dx-text); }
 html:has(main [data-section] a.card) .section-badge { margin: 0; padding: 0; background: none; border-radius: 0; font-family: 'JetBrains Mono', ui-monospace, Consolas, monospace;
   font-size: .7rem; color: var(--dx-muted); }
+html:has(main [data-section] a.card) .section-head:has(.dx-glyph) { display: grid; grid-template-columns: 52px minmax(0, 1fr); column-gap: 12px; row-gap: 4px; align-items: start; }
+html:has(main [data-section] a.card) .section-head:has(.dx-glyph) .section-title, html:has(main [data-section] a.card) .section-head:has(.dx-glyph) .section-badge { grid-column: 2; }
+html:has(main [data-section] a.card) .dx-glyph { grid-row: 1 / span 2; display: block; width: 52px; height: 52px; padding: 8px; margin: 0; border-radius: 13px;
+  color: var(--at-accent); background: color-mix(in oklab, currentColor 11%, transparent); border: 1px solid color-mix(in oklab, currentColor 22%, transparent); }
+html:has(main [data-section] a.card) .section:hover .dx-glyph { background: color-mix(in oklab, currentColor 18%, transparent); }
 html:has(main [data-section] a.card) .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 8px; }
 html:has(main [data-section] a.card) a.card { position: relative; overflow: hidden; display: flex; align-items: center; gap: 12px; min-height: 66px; padding: 12px 14px 12px 17px;
   border-radius: 10px; background: var(--dx-surf2); border: 1px solid transparent; color: var(--dx-text); text-decoration: none;
@@ -271,6 +276,8 @@ html:has(main [data-section] a.card) .cdesc { color: var(--dx-muted); }
 @media (max-width: 860px) {
   html:has(main [data-section] a.card) .section { grid-template-columns: minmax(0, 1fr); }
   html:has(main [data-section] a.card) .section-head { flex-direction: row; align-items: baseline; justify-content: space-between; gap: 12px; padding: 2px 2px 0; }
+  html:has(main [data-section] a.card) .section-head:has(.dx-glyph) { grid-template-columns: 42px minmax(0, 1fr); align-items: center; }
+  html:has(main [data-section] a.card) .dx-glyph { width: 42px; height: 42px; padding: 6px; border-radius: 11px; }
 }
 @media (max-width: 640px) {
   html:has(main [data-section] a.card) .dx-bar-in { flex-direction: column; align-items: stretch; gap: 8px; padding: 8px 16px; }
